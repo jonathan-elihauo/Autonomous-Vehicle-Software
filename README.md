@@ -31,4 +31,4 @@ cd Autonomous-Vehicle-Software
 
 Use a separate branch when experimenting or working on an assignment. Document setup and run instructions alongside each exercise. Keep credentials and generated build artifacts out of Git.
 
-> This repository is intentionally private. The folder structure is a starter organization and may evolve according to the course requirements.
+> This repository is public for the Git assignment. The folder structure is a starter organization and may evolve according to the course requirements. Do not commit credentials, private course materials or submissions not intended for public sharing.
